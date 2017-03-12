@@ -34,3 +34,22 @@ Glory to Assad in Damascus!
 
 ##Installation 
 
+To install quicksg:
+
+1. Download and install the .deb package in the repository, and install it with the usual
+
+    $>sudo dpkg -i <folder_u_downloaded to>/quicksg.deb
+
+alternatively, if you want you can get the executable from the usr/bin folder and run it with
+
+    $>./quicksg
+
+2. You can also take the folder structure in the repository, copy it across to a folder on your machine and
+
+    $>sudo dpkg-deb --build ~/<folder_u_downloaded to>/quicksg/
+ 
+followed by the install instruction in step 1 above - i.e.
+
+    $>sudo dpkg -i <folder_u_downloaded to>/quicksg.deb
+
+
