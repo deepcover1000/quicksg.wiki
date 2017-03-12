@@ -1,6 +1,7 @@
-Welcome to the quicksg wiki!
+#Welcome to the quicksg wiki!
 
-quicksg.py is a terminal program with some use cases.
+quicksg is a terminal program with some use cases:
+
 (1) quicksg can find the current /sg thread and open a browser tab
 containing that thread.
 
@@ -14,18 +15,22 @@ threads containing additionally specified search terms
 
 Glory to Assad in Damascus!
 
-Usage:
-  quicksg.py
-  quicksg.py [-h -v -f -s]
-  quicksg.py [-f FIND [default: /sg]]
-  quicksg.py [-s SEARCHTERMS SEARCHTERMS SEARCHTERMS [default: /sg]]
-  quicksg.py [-h | --help]
-  quicksg.py --version
+##Usage:
+    quicksg
+    quicksg [-h -v -f -s]
+    quicksg [-f FIND [default: /sg]]
+    quicksg [-s SEARCHTERMS SEARCHTERMS SEARCHTERMS [default: /sg]]
+    quicksg [-h | --help]
+    quicksg --version
 
-Options:
+##Options:
 
-  -h --help    Show this screen and exit.
-  -f --find  FIND  --find=FIND    Get all OP threads on the catalog
-  -s --search  SEARCHTERMS  --search=SEARCHTERMS     Search the catalog and
-  present OP threads containing term, and open a new tab in browser for each.
-  -v --version     Show version and exit.
+    -h --help    Show this screen and exit.
+    -f --find  FIND  --find=FIND    Get all OP threads on the catalog
+    -s --search  SEARCHTERMS  --search=SEARCHTERMS     Search the catalog and
+     present OP threads containing term, and open a new tab in browser for each.
+    -v --version     Show version and exit.
+
+
+##Installation 
+
