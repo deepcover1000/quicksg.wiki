@@ -16,6 +16,7 @@ threads containing additionally specified search terms
 Glory to Assad in Damascus!
 
 ##Usage:
+
      quicksg
      quicksg [-h -v -f -s]
      quicksg [-f FIND [default: /sg]]
