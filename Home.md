@@ -16,12 +16,12 @@ threads containing additionally specified search terms
 Glory to Assad in Damascus!
 
 ##Usage:
-    quicksg
-    quicksg [-h -v -f -s]
-    quicksg [-f FIND [default: /sg]]
-    quicksg [-s SEARCHTERMS SEARCHTERMS SEARCHTERMS [default: /sg]]
-    quicksg [-h | --help]
-    quicksg --version
+     quicksg
+     quicksg [-h -v -f -s]
+     quicksg [-f FIND [default: /sg]]
+     quicksg [-s SEARCHTERMS SEARCHTERMS SEARCHTERMS [default: /sg]]
+     quicksg [-h | --help]
+     quicksg --version
 
 ##Options:
 
@@ -34,7 +34,7 @@ Glory to Assad in Damascus!
 
 ##Installation 
 
-To install quicksg:
+To install quicksg on Debian derivatives:
 
 1. Download and install the .deb package in the repository, and install it with the usual
 
@@ -43,6 +43,8 @@ To install quicksg:
 alternatively, if you want you can get the executable from the usr/bin folder and run it with
 
     $>./quicksg
+
+###Rolling your own
 
 2. You can also take the folder structure in the repository, copy it across to a folder on your machine and
 
@@ -53,3 +55,13 @@ followed by the install instruction in step 1 above - i.e.
     $>sudo dpkg -i folder_u_downloaded to/quicksg.deb
 
 
+##Windows Users
+
+I am not a Windows user, so I have not looked in on the Windows executable creation cycle. If you have some advice let me know, otherwise Windows is likely to remain unsupported or delayed. 
+
+However, all is not lost! You can take the Python3 quicksg.py file, place it into some directory and run it from there. I assume you will need to install python and the relevant modules ( see script ).
+Once you have all of this executing the code is a matter of typing:
+
+    $>python3 quicksg.py [Options - see above usage guide]
+
+It won't be as convenient as running from commandline, but it should fetch and open a firefox tab with the current /sg thread.
