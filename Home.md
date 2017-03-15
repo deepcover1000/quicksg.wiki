@@ -1,4 +1,4 @@
-#Welcome to the quicksg wiki!
+# Welcome to the quicksg wiki!
 
 quicksg is a terminal program with some use cases:
 
@@ -15,7 +15,7 @@ threads containing additionally specified search terms
 
 Glory to Assad in Damascus!
 
-##Usage:
+## Usage:
 
      quicksg
      quicksg [-h -v -f -s]
@@ -24,7 +24,7 @@ Glory to Assad in Damascus!
      quicksg [-h | --help]
      quicksg --version
 
-##Options:
+## Options:
 
     -h --help    Show this screen and exit.
     -f --find  FIND  --find=FIND    Get all OP threads on the catalog
@@ -33,7 +33,7 @@ Glory to Assad in Damascus!
     -v --version     Show version and exit.
 
 
-##Installation 
+## Installation 
 
 To install quicksg on Debian derivatives:
 
@@ -45,7 +45,7 @@ alternatively, if you want you can get the executable from the usr/bin folder an
 
     $>./quicksg
 
-###Rolling your own
+### Rolling your own
 
 2. You can also take the folder structure in the repository, copy it across to a folder on your machine and
 
@@ -56,7 +56,7 @@ followed by the install instruction in step 1 above - i.e.
     $>sudo dpkg -i folder_u_downloaded to/quicksg.deb
 
 
-##Windows Users
+## Windows Users
 
 I am not a Windows user, so I have not looked in on the Windows executable creation cycle. If you have some advice let me know, otherwise Windows is likely to remain unsupported or delayed. 
 
