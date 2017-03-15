@@ -39,7 +39,7 @@ To install quicksg on Debian derivatives:
 
 1. Download and install the .deb package in the repository, and install it with the usual
 
-    $>sudo dpkg -i folder_u_downloaded to/quicksg.deb
+    $>sudo dpkg -i folder_u_downloaded_to/quicksg.deb
 
 alternatively, if you want you can get the executable from the usr/bin folder and run it with
 
@@ -53,7 +53,7 @@ alternatively, if you want you can get the executable from the usr/bin folder an
  
 followed by the install instruction in step 1 above - i.e.
 
-    $>sudo dpkg -i folder_u_downloaded to/quicksg.deb
+    $>sudo dpkg -i folder_u_downloaded_to/quicksg.deb
 
 
 ## Windows Users
